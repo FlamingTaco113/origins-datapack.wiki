@@ -42,3 +42,17 @@ An unsuspecting Hoglin not realizing its fate
 </p>
 
 However, what Porkchops less reliable as a food source than mushroom soup is the need to cook them. The only place where you can get coal in the Nether is in fortresses from Wither Skeletons, or using Blaze Rods. Alternatively, you can use sticks to cook the porkchops, but it is very inefficient.
+
+## New Tools
+After grabbing some planks and acquiring a crafting table, try to find blackstone, the Nether's Cobblestone. This will allow you to significantly upgrade your tools.
+
+# Finding a Home
+Try to locate a nether waste biome to build your home, and crave into the side of a wall. Nether Wastes do not house many hostile mobs, with the main hostile mobs you will be encountering being Ghasts and Piglins (if not wearing gold armor). Like Villagers, Piglins are able to open doors and enter your living space, which can become especially problematic when opening chests, as it will anger the Piglins letting them come into your home and kill you. Luckily, they are unable to open fence gates, so just surround your front door with a fence and fence gate, or just replace your door with a fence gate.
+
+<p align="center">
+    <img width="848" src="https://github.com/FlamingTaco113/origins-datapack/assets/164125083/5d9b4b33-d308-4ae9-bdab-d49dc5c47ada" alt="blazeborn_house">
+</p>
+
+<p align="center"><b>
+A questionable starter house versus a good starter house 
+</p>
