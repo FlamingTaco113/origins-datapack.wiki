@@ -1,5 +1,6 @@
-![origins_datapack_wiki_logo_no_top](https://github.com/FlamingTaco113/origins-datapack/assets/164125083/7ea4e134-8d4e-4123-b4d6-1f90e6b7c8f0)
+<p align="center">
+    <img width="1023" src="https://github.com/FlamingTaco113/origins-datapack/assets/164125083/d55d99f0-ebb9-46b7-83bf-f5b987ba91ce" alt="origins_datapack_wiki_logo_no_top">
 
 # Official Origins Datapack Wiki
 
-This is the official origins datapack wiki, containing information regarding the datapack commands, or origin information
+This is the official Origins Datapack Wiki, containing information regarding the datapack commands, origin information, and guides for select origins
