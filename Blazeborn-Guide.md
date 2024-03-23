@@ -1,4 +1,7 @@
-![origins_datapack_wiki_logo_no_top](https://github.com/FlamingTaco113/origins-datapack/assets/164125083/d55d99f0-ebb9-46b7-83bf-f5b987ba91ce)
+<p align="center">
+    <img width="1023" src="https://github.com/FlamingTaco113/origins-datapack/assets/164125083/d55d99f0-ebb9-46b7-83bf-f5b987ba91ce" alt="origins_datapack_wiki_logo_no_top">
+<p align="center"><b>
+
 ![blazeborn_header](https://github.com/FlamingTaco113/origins-datapack/assets/164125083/9aacccc2-73be-407f-aafd-7bf65772a7f2)\
 The Blazeborn is a nether-based origin, which massively changes the game by forcing the player to start in the nether, rather than the overworld
 
@@ -87,6 +90,15 @@ In order to make a Nether Portal to escape, you will require at least 10 Obsidia
 By looting different structures found throughout the Nether, it is quite easy to obtain a large amount of obsidian in a short amount of time. Looting Nether Fortresses, Bastion Remnants and Ruined portals are likely your best bet to obtain the 10 obsidian you need to leave the nether. 
 <p align="center">
     <img width="1264" src="https://github.com/FlamingTaco113/origins-datapack/assets/164125083/50175088-33a0-4f32-b050-9bf6adb69604" alt="obsidian_locations">
-
+<p align="center"><b>
+Different locations to find obsidian
+</p>
 ### Method 2: Piglin Bartering
 By bartering with Piglins, there is an 8.71 percent change to have Piglins drop only one obsidian. This means that you would likely need over 115 gold ingots to get the amount of obsidian you need
+
+### Method 3: Finding a Diamond Pickaxe in a Bastion Remnant
+If you happen to be lucky enough and find a diamond pickaxe in a Bastion Remnant, you can simply use it to mine Ruined Portals to create the needed portal.
+
+## Exiting the Nether
+With your newfound obsidian, create the Nether Portal and get to the overworld!
+![portal_escape](https://github.com/FlamingTaco113/origins-datapack/assets/164125083/3d19683d-c29f-412f-bbf3-139b8fa97026)
