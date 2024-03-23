@@ -7,7 +7,6 @@ Selecting the Blazeborn Origin will immediately spawn you in the Nether, with no
 
 ### Fire Resistance
 Giant lava lakes now essentially become oceans, allowing you to traverse them easily
- \
  
 # Spawning In
 As with a lot of aspects of Minecraft, the difficulty of your beginnings in the Nether will be entirely up to the world seed. Ideally, you want to spawn in a Warped Forest or Crimson Forest biome. These are the only Nether biomes that provide the resources you need to craft tools.\
