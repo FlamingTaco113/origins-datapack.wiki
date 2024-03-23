@@ -1,4 +1,4 @@
-![origins_datapack_wiki_logo](https://github.com/FlamingTaco113/origins-datapack/assets/164125083/c153f4a7-f5ce-4308-98db-28f2633407d8)
+![origins_datapack_wiki_logo_no_top](https://github.com/FlamingTaco113/origins-datapack/assets/164125083/7ea4e134-8d4e-4123-b4d6-1f90e6b7c8f0)
 
 # Official Origins Datapack Wiki
 
