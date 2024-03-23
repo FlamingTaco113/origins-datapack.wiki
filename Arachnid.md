@@ -6,7 +6,7 @@ The Arachnid origin is a medium difficulty origin, granting players useful upsid
 * Grants the ability to climb walls
 * Attacks spawn cobwebs on the attacked entity
 
-## Avian Cons
+## Arachnid Cons
 * Total health is reduced to seven hearts
 
 ## Climbing Wall Instructions
