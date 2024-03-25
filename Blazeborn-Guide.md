@@ -93,6 +93,7 @@ By looting different structures found throughout the Nether, it is quite easy to
 <p align="center"><b>
 Different locations to find obsidian
 </p>
+
 ### Method 2: Piglin Bartering
 By bartering with Piglins, there is an 8.71 percent change to have Piglins drop only one obsidian. This means that you would likely need over 115 gold ingots to get the amount of obsidian you need
 
