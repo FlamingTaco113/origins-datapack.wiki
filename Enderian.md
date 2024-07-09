@@ -5,8 +5,8 @@ The Enderian origin is an moderately easy origin, granting an infinite use ender
 ## Enderian Pros
 * Health is increased to 15 hearts
 * Gains an infinite use ender pearl
-* Block Reach is increased to 5
-* Entity Reach is increased to 3.5
+* Block Reach is increased to 5 blocks
+* Entity Reach is increased to 3.5 blocks
 
 ## Enderian Cons
 * Contact with water damages the player (water blocks, rain, etc)
