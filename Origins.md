@@ -7,6 +7,7 @@
 [Elytrian](https://github.com/FlamingTaco113/origins-datapack/wiki/Elytrian)\
 [Enderian](https://github.com/FlamingTaco113/origins-datapack/wiki/Enderian)\
 [Evoker](https://github.com/FlamingTaco113/origins-datapack/wiki/Evoker)\
+[Giant](https://github.com/FlamingTaco113/origins-datapack/wiki/Giant)\
 [Merling](https://github.com/FlamingTaco113/origins-datapack/wiki/Merling)\
 [Arachnid](https://github.com/FlamingTaco113/origins-datapack/wiki/Arachnid)\
 [Wraith](https://github.com/FlamingTaco113/origins-datapack/wiki/Wraith)
