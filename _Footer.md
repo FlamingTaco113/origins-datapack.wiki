@@ -1,1 +1,1 @@
-Copyright 2023-2024 FlamingTaco113
+FlamingTaco113 | 2023-2024 
