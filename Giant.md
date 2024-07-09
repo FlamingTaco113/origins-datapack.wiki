@@ -1,6 +1,6 @@
 ![giant_header](https://github.com/FlamingTaco113/origins-datapack/assets/164125083/9ca02992-114d-4e28-87bf-380266f8b9af)
 # Overview
-The Giant origin is meant as a basic origin, allowing players to live out their Minecraft experience being 8 blocks tall. The Giant is **an original origin**.
+The Giant origin is a medium difficulty origin granting increased height but hindering movement. The Giant is **an original origin**.
 
 ## Giant Pros
 * Health increases to 20 hearts
