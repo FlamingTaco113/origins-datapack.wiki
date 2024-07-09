@@ -4,7 +4,7 @@ The Elytrian origin is an easier origin, allowing letting the player start with 
 
 ## Elytrian Pros
 * Gains infinite unbreaking elytra
-* A launch ability with a cooldown of one minute
+* A launch ability with a cooldown of 30 seconds
 
 ## Elytrian Cons
 * Total health is reduced to seven hearts 
