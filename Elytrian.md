@@ -10,4 +10,4 @@ The Elytrian origin is an easier origin, allowing letting the player start with 
 * Total health is reduced to seven hearts 
 
 ## Elytrian Launch Instructions
-To use the Elytrian's upwards launch ability, hold nothing in your main hand and right click. You can tell when the ability is recharged when standing on the ground crouching and seeing clouds appear at the feet
+To use the Elytrian's upwards launch ability, hold nothing in your main hand and right click. You can tell when the ability is recharged when standing on the ground crouching and seeing clouds appear at the feet. This ability can only be used when on the ground.
