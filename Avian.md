@@ -4,7 +4,9 @@ The Avian origin acts as a basic starter origin, allowing those who do not want 
 
 ## Avian Pros
 * Gains infinite slow falling 2
-* Gains infinite speed 1
+* Increased speed
+* Increased jump height
+* Fall damage height is increased
 
 ## Avian Cons
 * Prevents the player from eating meat, dealing five hearts of damage upon consumption of any meat item
