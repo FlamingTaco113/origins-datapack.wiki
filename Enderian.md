@@ -3,7 +3,10 @@
 The Enderian origin is an moderately easy origin, granting an infinite use ender pearl. If the player dies and uses the ender pearl, it will not be given back, rather, the player can obtain another ender pearl and it will grant infinite uses. The Enderian is **not an original origin**, being recreated from the original Fabric mod.
 
 ## Enderian Pros
+* Health is increased to 15 hearts
 * Gains an infinite use ender pearl
+* Block Reach is increased to 5
+* Entity Reach is increased to 3.5
 
 ## Enderian Cons
 * Contact with water damages the player (water blocks, rain, etc)
