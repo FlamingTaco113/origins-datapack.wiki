@@ -4,6 +4,7 @@
 # Information regarding the current origins in the game
 [Avian](https://github.com/FlamingTaco113/origins-datapack/wiki/Avian)\
 [Blazeborn](https://github.com/FlamingTaco113/origins-datapack/wiki/Blazeborn)\
+[Dwarf](https://github.com/FlamingTaco113/origins-datapack/wiki/Dwarf)\
 [Elytrian](https://github.com/FlamingTaco113/origins-datapack/wiki/Elytrian)\
 [Enderian](https://github.com/FlamingTaco113/origins-datapack/wiki/Enderian)\
 [Evoker](https://github.com/FlamingTaco113/origins-datapack/wiki/Evoker)\
