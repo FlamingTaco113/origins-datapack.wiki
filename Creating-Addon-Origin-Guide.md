@@ -74,7 +74,7 @@ Now lets explain what each of these files do, and what you need to do to get you
 # pack.mcmeta
 Navigate to
 ```
-origins-datapack-v1.1.8/
+origins-addon-pack-v1.1.8/
 ├── pack.mcmeta
 └── pack.png
 ```
@@ -89,6 +89,7 @@ The only thing we will go into here is the `pack.mcmeta` file which should look 
   }
 }
 ```
+Replace the datapack version with the current pack_format for the Minecraft version you are working for, which can be found [here](https://minecraft.wiki/w/Pack_format)
 Replace the <ADDON ORIGIN NAME> with the name of your addon pack, and author with your username.
 # ADVANCEMENT
 Navigate to
@@ -481,11 +482,11 @@ When you are ready to upload your creation, make sure that you zip everything up
 # ZIP GUIDE
 Go into your `origins-addon-pack-v1.1.8`, where you will see:
 ```
-origins-datapack-v1.1.8/
+origins-addon-pack-v1.1.8/
 ├── data
 ├── pack.mcmeta
 └── pack.png
 ```
-Select `data`, `pack.mcmeta`, and `pack.png`, and right click them. You will see an option to 'send to' and then Compressed (zippe) folder, which you will select. Then rename your newly created zip file.
+Select `data`, `pack.mcmeta`, and `pack.png`, and right click them. You will see an option to 'send to' and then Compressed (zippe) folder, which you will select. Then rename your newly created zip file in the format of `origins-addon-pack-originnname-v(version)`.
 Then, repeat the same process, zipping the addon_lists.txt together with the newly created zip file.
 This will be what you upload when you go to share your project!
