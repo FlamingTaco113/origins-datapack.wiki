@@ -234,7 +234,7 @@ advancement grant @s only origins_addon_originname:origins/originname
 title @s title {"text":"<Origin Display Name>","color":"white"}
 ```
 This file's purpose is to set the players Origin to your custom origin when they select it on the origin selection screen.\
-As well, you can change the color of the text of your origin listed Origin to be by changing `white` with your preferred color. You can pick from any of the colors [here](https://minecraft.wiki/w/Formatting_codes#Color_codes).\
+As well, you can change the color of the text of your origin listed Origin to be by changing `white` with your preferred color. You can pick from any of the colors [here](https://minecraft.wiki/w/Formatting_codes#Color_codes).
 And like everything else, more replacing!
 ```
 tag @s add flamingtaco.flying_creeper
@@ -308,7 +308,7 @@ Opening the file
 tellraw @s {"click_event":{"action":"run_command","command":"/trigger zzauthor.originname_p"},"color":"dark_gray","hover_event":{"action":"show_text","value":[{"text":"[ADD SHORT DESCRIPTION OF ORIGIN ABILITIES] [AND SEPERATE THEM IN BRACKETS]"}]},"italic":false,"text":"<ADDON ORIGIN DISPLAY NAME>"}
 ```
 Now while most of this is just replacing again, you will see the `[ADD SHORT DESCRIPTION OF ORIGIN ABILITIES] [AND SEPERATE THEM IN BRACKETS]` which is pretty self explanatory, and just make sure to keep it between the brackets.\
-As well, you can change the color of the text of your origin listed Origin to be by changing `white` with your preferred color. You can pick from any of the colors [here](https://minecraft.wiki/w/Formatting_codes#Color_codes).\
+As well, you can change the color of the text of your origin listed Origin to be by changing `white` with your preferred color. You can pick from any of the colors [here](https://minecraft.wiki/w/Formatting_codes#Color_codes).
 ```
 tellraw @s {"click_event":{"action":"run_command","command":"/trigger zzauthor.originname_p"},"color":"green","hover_event":{"action":"show_text","value":[{"text":"[Health reduced to 8 Hearts] [Explode] [Fly]"}]},"italic":false,"text":"Flying Creeper"}
 ```
