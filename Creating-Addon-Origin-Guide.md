@@ -414,7 +414,7 @@ origins-datapack-v1.1.8/
             ├── disable_picks_list.mcfunction
             ├── load_list.mcfunction
             ├── reset_list.mcfunction
-            └── tick_list.mcfunctionn
+            └── tick_list.mcfunction
 ```
 Open the txt list from earlier, as this is where the people downloading your addon will go to set up your addon.
 Inside should look something like this
