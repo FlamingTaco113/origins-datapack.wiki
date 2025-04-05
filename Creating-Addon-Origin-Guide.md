@@ -89,8 +89,8 @@ The only thing we will go into here is the `pack.mcmeta` file which should look 
   }
 }
 ```
-Replace the datapack version with the current pack_format for the Minecraft version you are working for, which can be found [here](https://minecraft.wiki/w/Pack_format)
-Replace the <ADDON ORIGIN NAME> with the name of your addon pack, and author with your username.
+Replace the datapack version with the current pack_format for the Minecraft version you are working for, which can be found [here](https://minecraft.wiki/w/Pack_format)\
+Replace the <ADDON ORIGIN NAME> with the name of your addon pack, and replace author with your username.
 # ADVANCEMENT
 Navigate to
 ```
