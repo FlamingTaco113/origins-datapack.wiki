@@ -12,8 +12,15 @@ Linked below is a template addon pack which you will need to download.\
 While not required, it is **highly** recommended that you download Microsoft's Visual Studio Code in order to manage your files.
 
 # DOWNLOADED TEMPLATE
-Once downloaded, you will need to unzip the file to begin editing it.
-Once opened, you will see this file structure:
+Once downloaded, you will need to unzip the file to begin editing it. 
+It should look like this:
+```
+addon_template
+  origins-datapack-v1.1.8
+  addon_lists.txt
+```
+We will come back to the `addon_lists.txt` later.
+Next, open the `origins-datapack-v1.1.8` (or whatever the current version is) folder, and when opened, you will see this file structure:
 
 ```
 origins-addon-pack-v1.1.8/
@@ -42,8 +49,8 @@ origins-addon-pack-v1.1.8/
                 └── tick.mcfunction
 ```
 # IMPORTANT
-While working, replace every instance `author` with your username (in lowercase), `originname` with the namespace of your\
-origin (in lowercase) , while replacing `<ADDON ORIGIN DISPLAY NAME>` with the display name of your origin, for example, if you had an origin called Flying Creeper:
+While working, replace every instance `author` with your username (in lowercase, with no numbers or special characters), `originname` with the namespace of your\
+origin (in lowercase, with no numbers or special characters) , while replacing `<ADDON ORIGIN DISPLAY NAME>` with the display name of your origin, for example, if you had an origin called Flying Creeper:
 ```
 author --> flamingtaco
 ```
@@ -64,9 +71,27 @@ origins_addon_originname --> origins_addon_flying_creeper
 **NOTE: WE WILL BE USING THE CUSTOM ORIGIN NAME FLYING CREEPER AS OUR EXAMPLE FOR THIS TUTORIAL**
 
 Now lets explain what each of these files do, and what you need to do to get your custom origin to work
-
+# pack.mcmeta
+Navigate to
+```
+origins-datapack-v1.1.8/
+├── pack.mcmeta
+└── pack.png
+```
+Luckily this is right at the beginning of the data pack, so it should not be too hard to find!
+The only thing we will go into here is the `pack.mcmeta` file which should look like this when opened
+```
+{
+  "pack": {
+    "pack_format": 71,
+    "supported_formats": [71, 71],
+    "description": "§6[ORIGINS ADDON]\n§e<ADDON ORIGIN NAME> by author"
+  }
+}
+```
+Replace the <ADDON ORIGIN NAME> with the name of your addon pack, and author with your username.
 # ADVANCEMENT
-Going to
+Navigate to
 ```
 origins-addon-pack-v1.1.8/
 └── data/
@@ -357,6 +382,7 @@ origins-addon-pack-v1.1.8/
     └── origins_addon_originname/
         └── function/
             └── reset_origin.mcfunction
+```
 and opening `reset_origin.mcfuncton` you will be met with this:
 ```
 tag @s remove author.originname
@@ -374,3 +400,92 @@ attribute @s minecraft:movement_speed base reset
 
 scoreboard players set @s zzflamingtaco.flying_creeper_p 0
 ```
+This concludes the addon folder portion of this guide./
+Next, we will be moving on to a very important step to ensure that the origins datapack recognizes your addon.
+# ADDON LIST FILES
+The Origins Datapack (downloaded [here](https://modrinth.com/datapack/origins-datapack)) requires that you add certain lines of code to ensure that your addon is recognized by the data pack. This step requires people to copy and paste lines of code into certain files found within the data pack.\
+First, navigate to `addons` in the Origins Datapack
+```
+origins-datapack-v1.1.8/
+└── origins/
+    └── function/
+        └── addons/
+            ├── addon_origins_list_list.mcfunction
+            ├── disable_picks_list.mcfunction
+            ├── load_list.mcfunction
+            ├── reset_list.mcfunction
+            └── tick_list.mcfunctionn
+```
+Open the txt list from earlier, as this is where the people downloading your addon will go to set up your addon.
+Inside should look something like this
+```
+################################################################################
+# THIS ADDON IS FOR VERSION:v1.1.8                                             #
+# NAVIGATE TO THE ORIGINS DATAPACK FILES IN YOUR WORLD, INTO THE ADDONS FOLDER #
+# data\origins\function\addons						       #
+################################################################################
+
+# COPY AND PASTE THE BELOW LINE INTO addons_origins_list_list.mcfunction
+function origins_addon_originname:technical/list
+
+# COPY AND PASTE THE BELOW LINE INTO disable_picks_list.mcfunction
+trigger zzauthor.originname_p add 0
+
+
+# COPY AND PASTE THE BELOW LINE INTO load_list.mcfunction
+function origins_addon_originname:technical/load
+
+
+# COPY AND PASTE THE BELOW LINE INTO reset_list.mcfunction
+function origins_addon_originname:reset_origin
+
+
+# COPY AND PASTE THE BELOW LINE INTO tick_list.mcfunction
+function origins_addon_originname:technical/tick
+```
+First, replace the version at the top with whatever the current version of the Origins Datapack is, as this will let players who downloaded your addon know if it is compatible with the same version they are using.\
+\
+Next, we need to add the lines of code that need to be copy and pasted into the addon files in the Origins Datapack datapack\
+Lucky for us, this is just more replacing `author` and `originname`\
+Using our Flying Creeper example
+```
+################################################################################
+# THIS ADDON IS FOR VERSION:v1.1.8                                             #
+# NAVIGATE TO THE ORIGINS DATAPACK FILES IN YOUR WORLD, INTO THE ADDONS FOLDER #
+# data\origins\function\addons						       #
+################################################################################
+
+# COPY AND PASTE THE BELOW LINE INTO addons_origins_list_list.mcfunction
+function origins_addon_flying_creeper:technical/list
+
+# COPY AND PASTE THE BELOW LINE INTO disable_picks_list.mcfunction
+trigger zzflamingtaco113.flying_creeper_p add 0
+
+
+# COPY AND PASTE THE BELOW LINE INTO load_list.mcfunction
+function origins_addon_flying_creeper:technical/load
+
+
+# COPY AND PASTE THE BELOW LINE INTO reset_list.mcfunction
+function origins_addon_flying_creeper:reset_origin
+
+
+# COPY AND PASTE THE BELOW LINE INTO tick_list.mcfunction
+function origins_addon_flying_creeper:technical/tick
+```
+Save the text file and you are done!
+
+Testing your addon is as simple as copying and pasting the lines from the `addon_lists.txt` where it tells you to in the Origins Datapack!
+When you are ready to upload your creation, make sure that you zip everything up properly.
+
+# ZIP GUIDE
+Go into your `origins-addon-pack-v1.1.8`, where you will see:
+```
+origins-datapack-v1.1.8/
+├── data
+├── pack.mcmeta
+└── pack.png
+```
+Select `data`, `pack.mcmeta`, and `pack.png`, and right click them. You will see an option to 'send to' and then Compressed (zippe) folder, which you will select. Then rename your newly created zip file.
+Then, repeat the same process, zipping the addon_lists.txt together with the newly created zip file.
+This will be what you upload when you go to share your project!
