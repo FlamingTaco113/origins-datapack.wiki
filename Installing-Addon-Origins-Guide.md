@@ -12,10 +12,10 @@ First, you will need to unzip the official Origins Datapack and place it into yo
 Next, unzip the downloaded addon Origin, and go into the folder, it should look something like this
 ```
 addon
-  origins-addon_pack_originname-v1.1.8.zip
+  origins-addon-pack-originname-v1.1.8.zip
   addon_lists.txt
 ```
-Begin by placing the `origins-addon_pack_originname-v1.1.8.zip` into your `datapacks` folder.
+Begin by placing the `origins-addon-pack-originname-v1.1.8.zip` into your `datapacks` folder.
 Next, open the `addon_lists.txt` file. Inside should contain lines of Minecraft Code (mcfunction), which need to be copied into the Origins Datapack thats in your Minecraft world.
 In the Origins Datapack, locate the `addons` folder, found in
 ```
