@@ -77,4 +77,16 @@ function origins_addon_flying_creeper:reset_origin --> reset_list.mcfunction
 ```
 function origins_addon_flying_creeper:technical/tick --> tick_list.mcfunction
 ```
+For example, the tick_list.mcfunction file would look like this:
+```
+# COPY AND PASTE CODE LINES FROM THE PROVIDED addon_lists.txt file #
+function origins_addon_flying_creeper:technical/tick
+```
+And if you wanted to add more, all you do is newline it, so if we had a Flying Creeper addon and a Vampire addon, it would look something like this\
+(This example only shows the tick file)
+```
+# COPY AND PASTE CODE LINES FROM THE PROVIDED addon_lists.txt file #
+function origins_addon_flying_creeper:technical/tick
+function origins_addon_vampire:technical/tick
+```
 And that is all! Once you load into the world, you should see the addon origin available when you do `/trigger pick_origin`!
