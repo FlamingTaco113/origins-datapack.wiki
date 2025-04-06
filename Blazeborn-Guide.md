@@ -95,7 +95,7 @@ Different locations to find obsidian
 </p>
 
 ### Method 2: Piglin Bartering
-By bartering with Piglins, there is an 8.71 percent change to have Piglins drop only one obsidian. This means that you would likely need over 115 gold ingots to get the amount of obsidian you need
+By bartering with Piglins, there is an 8.71% chance to have Piglins drop only one obsidian. This means that you would likely need over 115 gold ingots to get the amount of obsidian you need
 
 ### Method 3: Finding a Diamond Pickaxe in a Bastion Remnant
 If you happen to be lucky enough and find a diamond pickaxe in a Bastion Remnant, you can simply use it to mine Ruined Portals to create the needed portal.
