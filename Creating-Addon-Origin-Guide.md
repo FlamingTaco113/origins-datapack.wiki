@@ -493,4 +493,4 @@ of `origins-datapack-originname-addon-v(version)`.\
 This will be what you upload when you go to share your project!
 Below is an example of a Vampire addon Origin that I created using this method, feel free to download for a reference or to just try it out!\
 [How to install addon packs](https://github.com/FlamingTaco113/origins-datapack/wiki/Installing-Addon-Origins-Guide)\
-[origins-datapack-vampire-addon-v1.1.8.zip](https://github.com/user-attachments/files/19622381/origins-datapack-vampire-addon-v1.1.8.zip)
+[origins-datapack-vampire-addon-v1.1.8.zip](https://github.com/user-attachments/files/19622402/origins-datapack-vampire-addon-v1.1.8.zip)
