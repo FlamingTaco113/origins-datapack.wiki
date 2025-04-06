@@ -487,6 +487,6 @@ origins-addon-pack-v1.1.8/
 ├── pack.mcmeta
 └── pack.png
 ```
-Select `data`, `pack.mcmeta`, and `pack.png`, and right click them. You will see an option to 'send to' and then Compressed (zippe) folder, which you will select. Then rename your newly created zip file in the format of `origins-addon-pack-originnname-v(version)`.
+Select `data`, `pack.mcmeta`, and `pack.png`, and right click them. You will see an option to 'send to' and then Compressed (zippe) folder, which you will select. Then rename your newly created zip file in the format of `origins-datapack-addon-pack-originnname-v(version)`.
 Then, repeat the same process, zipping the addon_lists.txt together with the newly created zip file.
 This will be what you upload when you go to share your project!
