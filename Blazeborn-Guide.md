@@ -36,14 +36,14 @@ Peacefully collecting mushrooms in the Nether Wastes
 
 ### Porkchops
 
-While restoring more hunger points, acquiring porkchops is much more difficult and dangerous. Porkchops are dropped by hoglins, the main inhabitants of the Crimson Forest biome, however they deal lots of damage, which can easily kill you due to the lack of armor. The main method to get porkchops is by make a three block high piller to put yourself just out of reach of the hoglins
+While restoring more hunger points, acquiring porkchops is much more difficult and dangerous. Porkchops are dropped by hoglins, the main inhabitants of the Crimson Forest biome, however they deal lots of damage, which can easily kill you due to the lack of armor. The main method to get porkchops is by make a three block high pillar to put yourself just out of reach of the hoglins
 ![image](https://github.com/FlamingTaco113/origins-datapack/assets/164125083/ed0c3ca8-a927-4a3d-be39-7a53284ca855)
 
 <p align="center"><b>
 An unsuspecting Hoglin not realizing its fate
 </p>
 
-However, what Porkchops less reliable as a food source than mushroom soup is the need to cook them. The only place where you can get coal in the Nether is in fortresses from Wither Skeletons, or using Blaze Rods. Alternatively, you can use sticks to cook the porkchops, but it is very inefficient.
+However, what makes Porkchops less reliable as a food source than mushroom soup is the need to cook them. The only place where you can get coal in the Nether is in fortresses from Wither Skeletons, or using Blaze Rods. Alternatively, you can use sticks to cook the porkchops, but it is very inefficient.
 
 ## New Tools
 After grabbing some planks and acquiring a crafting table, try to find blackstone, the Nether's Cobblestone. This will allow you to significantly upgrade your tools.
