@@ -7,7 +7,7 @@ This page will act as a guide and resource on how to create and properly impleme
 
 # GETTING STARTED
 Linked below is a template addon pack which you will need to download.\
-**CLICK [HERE]() TO DOWNLOAD TEMPLATE ADDON PACK**\
+**CLICK [HERE](https://github.com/user-attachments/files/19622423/origins-datapack-addon-template-v1.1.8.zip) TO DOWNLOAD TEMPLATE ADDON PACK**\
 \
 While not required, it is **highly** recommended that you download Microsoft's Visual Studio Code in order to manage your files.
 
