@@ -11,5 +11,5 @@ The Merling origin is a difficult origin to use, due to its reliance on water. W
 * The player suffocates when not underwater
 
 ## Merling Tips & Tricks
-The Merling class difficult to survive on land on with, however, with the use of water-filled cauldrons along with certain weather conditions such as rain thunderstorms, the Merling is able to thrive on land
+The Merling class difficult to survive on land on with, however, with the use of water-filled cauldrons along with certain weather conditions such as rain or thunderstorms, the Merling is able to thrive on land
 
