@@ -487,6 +487,9 @@ origins-addon-pack-v1.1.8/
 ├── pack.mcmeta
 └── pack.png
 ```
-Select `data`, `pack.mcmeta`, and `pack.png`, and right click them. You will see an option to 'send to' and then Compressed (zippe) folder, which you will select. Then rename your newly created zip file in the format of `origins-datapack-addon-pack-originnname-v(version)`.
-Then, repeat the same process, zipping the addon_lists.txt together with the newly created zip file.
+Select `data`, `pack.mcmeta`, and `pack.png`, and right click them. You will see an option to 'send to' and then Compressed (zipped) folder, which you will select. Then rename your newly created zip file in the format of `origins-datapack-addon-pack-originnname-v(version)`.\
+Then, repeat the same process, zipping the addon_lists.txt together with the newly created zip file, using the name format\
+of `origins-datapack-originname-addon-v(version)`.\
 This will be what you upload when you go to share your project!
+Below is an example of a Vampire addon Origin that I created using this method, feel free to download for a reference or to just try it out!\
+[origins-datapack-vampire-addon-v1.1.8.zip](https://github.com/user-attachments/files/19622381/origins-datapack-vampire-addon-v1.1.8.zip)
