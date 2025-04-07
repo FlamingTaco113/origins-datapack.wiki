@@ -9,7 +9,7 @@ This page will act as a guide on how to install custom addon Origins.
 First, you will need to unzip the official Origins Datapack and place the unzipped Origins Datapack into your world folder (it should be a folder with the same name), or unzip it if it is already in your `datapacks` folder in your world.
 
 # UNZIPPING THE ADDON
-Next, unzip the downloaded addon Origin, and go into the folder, it should look something like this
+Next, unzip the downloaded **addon Origin**, and go into the folder, it should look something like this
 ```
 addon
   origins-addon-pack-originname-v1.1.8.zip
