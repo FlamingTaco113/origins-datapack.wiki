@@ -30,6 +30,7 @@ origins-datapack-v1.1.8/
                 ├── reset_list.mcfunction
                 └── tick_list.mcfunction
 ```
+**SEE BELOW FOR EXAMPLES**
 All you need to do from here is copy each line of code from the `addon_lists.txt` into the appropriate `.mcfunction` file in the `addons` folder.
 **IMPORTANT: MAKE SURE TO NEWLINE WHEN YOU ADD MORE LINES OF CODE IN**
 As an example, lets say we downloaded the Flying Creeper origin, this is our `addon_lists.txt`
