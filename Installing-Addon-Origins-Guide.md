@@ -1,9 +1,10 @@
 <p align="center">
     <img width="1023" src="https://github.com/FlamingTaco113/origins-datapack/assets/164125083/d55d99f0-ebb9-46b7-83bf-f5b987ba91ce" alt="origins_datapack_wiki_logo_no_top">
 
-In versions v1.1.8+, Addon Origins are now available to add into the game
+In versions v1.1.8+, Addon Origins are now available to add into the game!
 
-This page will act as a guide on how to install custom addon Origins.
+This page will act as a guide on how to install custom addon Origins.\
+You can use [this](https://github.com/user-attachments/files/19823510/origins-datapack-vampire-addon-v1.1.8.zip) custom Vampire Origin I made as practice!
 
 # GETTING STARTED
 First, you will need to unzip the official Origins Datapack and place the unzipped Origins Datapack into your world folder (it should be a folder with the same name), or unzip it if it is already in your `datapacks` folder in your world.
