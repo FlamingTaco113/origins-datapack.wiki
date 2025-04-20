@@ -3,7 +3,9 @@
 
 In versions v1.1.8+, Addon Origins are now available to add into the game
 
-This page will act as a guide and resource on how to create and properly implement addon origins into the game
+This page will act as a guide and resource on how to create and properly implement addon origins into the game\
+Below is an example of a Vampire addon Origin that I created using this method, feel free to download for a reference or to just try it out!\
+[origins-datapack-vampire-addon-v1.1.8.zip](https://github.com/user-attachments/files/19622402/origins-datapack-vampire-addon-v1.1.8.zip)
 
 # GETTING STARTED
 Linked below is a template addon pack which you will need to download.\
@@ -492,6 +494,3 @@ Then, repeat the same process, zipping the addon_lists.txt together with the new
 of `origins-datapack-originname-addon-v(version)`.\
 This will be what you upload when you go to share your project!
 ### MAKE SURE TO LIST THE ORIGINS DATAPACK AS A DEPENDENCY!
-Below is an example of a Vampire addon Origin that I created using this method, feel free to download for a reference or to just try it out!\
-[How to install addon packs](https://github.com/FlamingTaco113/origins-datapack/wiki/Installing-Addon-Origins-Guide)\
-[origins-datapack-vampire-addon-v1.1.8.zip](https://github.com/user-attachments/files/19622402/origins-datapack-vampire-addon-v1.1.8.zip)
